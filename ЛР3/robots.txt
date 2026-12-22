@@ -1,7 +1,0 @@
-User-agent: *
-Disallow: /index.php?
-Allow: /index.php?page=home$
-Disallow: /app/
-Disallow: /config/
-Disallow: /storage/
-Sitemap: http://localhost:8080/sitemap.xml
