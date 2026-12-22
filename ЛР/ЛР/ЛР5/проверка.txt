@@ -1,0 +1,9 @@
+PHP backend - independent smoke test, 22.12.2026
+Nginx: not installed; proxy not tested
+
+GET / => HTTP 200
+GET /index.php?page=login => HTTP 200
+GET /index.php?page=register => HTTP 200
+GET /index.php?page=planner => HTTP 303
+GET /robots.txt => HTTP 200
+GET /sitemap.xml => HTTP 200
