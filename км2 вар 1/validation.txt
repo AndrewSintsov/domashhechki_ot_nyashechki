@@ -1,0 +1,26 @@
+Static validation: PASS
+Sitemap XML parse: PASS
+URLs: https://coffee.test/, https://coffee.test/menu.php, https://coffee.test/about.php, https://coffee.test/contacts.php, https://coffee.test/booking.php
+Robots directive: PASS
+Public canonical URLs: 5/5 PASS
+Private/result/error noindex: 2/2 PASS
+Mixed content (hardcoded HTTP src): 0
+404 status declaration: PASS
+CSV totals: 2400 visitors, 72 bookings, conversion=3.0%
+Offline gzip assets/style.css: 3911 -> 313 bytes (92.0% smaller)
+Offline gzip assets/app.js: 2946 -> 104 bytes (96.5% smaller)
+Offline gzip index.php: 783 -> 471 bytes (39.8% smaller)
+No syntax errors detected in C:\Users\pilot\Documents\Codex\2026-12-22\new-chat\work\km2-coffee-completed\site\404.php
+No syntax errors detected in C:\Users\pilot\Documents\Codex\2026-12-22\new-chat\work\km2-coffee-completed\site\about.php
+No syntax errors detected in C:\Users\pilot\Documents\Codex\2026-12-22\new-chat\work\km2-coffee-completed\site\booking.php
+No syntax errors detected in C:\Users\pilot\Documents\Codex\2026-12-22\new-chat\work\km2-coffee-completed\site\contacts.php
+No syntax errors detected in C:\Users\pilot\Documents\Codex\2026-12-22\new-chat\work\km2-coffee-completed\site\index.php
+No syntax errors detected in C:\Users\pilot\Documents\Codex\2026-12-22\new-chat\work\km2-coffee-completed\site\menu.php
+No syntax errors detected in C:\Users\pilot\Documents\Codex\2026-12-22\new-chat\work\km2-coffee-completed\site\success.php
+Syntax OK
+subject=CN = coffee.test
+notBefore=Nov 27 20:39:12 2026 GMT
+notAfter=Nov 24 20:39:12 2036 GMT
+X509v3 Subject Alternative Name: 
+    DNS:coffee.test
+Certificate and supplied training key match: PASS
